@@ -5,6 +5,8 @@
 Software and security tooling engineer building deterministic Python CLIs, .NET 8 cross-platform hardware telemetry apps, FastAPI diagnostic dashboards, and forensic triage toolkits.
 
 - Canonical Portfolio: https://abdelrahmanabuzed-onepice.github.io/
+- Direct Services Platform (AR): https://abouzed-services.wormedgpt.workers.dev/
+- Direct Services Platform (EN): https://abouzed-services.wormedgpt.workers.dev/en
 - GitHub Profile: https://github.com/abdelrahmanabuzed-onepice
 - LinkedIn: https://www.linkedin.com/in/abdelrahman-abouzed/
 
