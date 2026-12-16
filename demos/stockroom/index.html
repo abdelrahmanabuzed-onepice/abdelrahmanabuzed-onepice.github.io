@@ -85,6 +85,15 @@ const labels=["25 أكت","1 نوف","8 نوف","15 نوف","22 نوف","29 نو
 const el=id=>document.getElementById(id);
 const fmt=new Intl.NumberFormat("en-US");
 const sum=values=>values.reduce((total,value)=>total+value,0);
+function arCount(n,oneSingle,twoDual,few,many,base){
+  const m=n%100;
+  if(n===0)return "0 "+few;
+  if(n===1)return oneSingle;
+  if(n===2)return twoDual;
+  if(m>=3&&m<=10)return fmt.format(n)+" "+few;
+  if(m>=11)return fmt.format(n)+" "+many;
+  return fmt.format(n)+" "+base;
+}
 let period=8;
 function selection(){
   const horizon=Number(el("horizon").value);
@@ -97,16 +106,17 @@ function selection(){
 function render(){
   const rows=selection(), orders=rows.filter(p=>p.needed>0);
   const total=sum(rows.map(p=>p.units*p.price)), profit=sum(rows.map(p=>p.units*(p.price-p.cost)));
+  const h=Number(el("horizon").value), qtyTotal=sum(orders.map(p=>p.needed));
   const values={revenue:fmt.format(total),profit:fmt.format(profit),margin:"هامش الربح "+(100*profit/total).toFixed(1)+"٪",
-    volume:fmt.format(sum(rows.map(p=>p.units))),count:"عدد الأصناف المعروضة "+rows.length,atRisk:orders.length,
-    riskHint:"لتغطية "+el("horizon").value+" يوم",budget:fmt.format(sum(orders.map(p=>p.needed*p.cost))),
-    plan:orders.length?"إجمالي الكمية المقترحة "+sum(orders.map(p=>p.needed))+" وحدة. عدد الأصناف المطلوبة "+orders.length+".":"المخزون الحالي يغطي الفترة المختارة."};
+    volume:fmt.format(sum(rows.map(p=>p.units))),count:"عدد الأصناف المعروضة: "+rows.length,atRisk:orders.length,
+    riskHint:"لتغطية "+arCount(h,"يوم واحد","يومين","أيام","يومًا","يوم"),budget:fmt.format(sum(orders.map(p=>p.needed*p.cost))),
+    plan:orders.length?"إجمالي الكمية المقترحة: "+arCount(qtyTotal,"وحدة واحدة","وحدتين","وحدات","وحدة","وحدة")+". الأصناف المطلوبة: "+arCount(orders.length,"صنف واحد","صنفين","أصناف","صنفًا","صنف")+".":"المخزون الحالي يغطي الفترة المختارة بالكامل."};
   for(const [id,value] of Object.entries(values)) el(id).textContent=value;
   const weekly=Array.from({length:period},(_,i)=>sum(rows.map(p=>p.sales[i]*p.price)));
   const dates=labels.slice(-period);
-  el("chart").innerHTML=weekly.map((v,i)=>'<div class="barcol" aria-label="'+dates[i]+'، '+fmt.format(v)+' جنيه" title="'+dates[i]+' · '+fmt.format(v)+' ج.م"><b>'+Number((v/1000).toFixed(1))+'</b><div class="bar" style="height:'+v/Math.max(...weekly)*77+'%"></div></div>').join("");
+  el("chart").innerHTML=weekly.map((v,i)=>'<div class="barcol" aria-label="'+dates[i]+'، '+fmt.format(v)+' جنيهاً" title="'+dates[i]+' · '+fmt.format(v)+' ج.م"><b>'+Number((v/1000).toFixed(1))+'</b><div class="bar" style="height:'+v/Math.max(...weekly)*77+'%"></div></div>').join("");
   el("weeks").innerHTML=dates.map(date=>"<span>"+date+"</span>").join("");
-  el("stock").innerHTML=rows.map(p=>'<tr><td><strong>'+p.name+'</strong></td><td><bdi class="sku">'+p.sku+'</bdi></td><td>'+p.units+'</td><td>'+p.stock+'</td><td>'+Math.floor(p.cover)+' يوم</td><td class="'+(p.needed?'qty':'')+'">'+p.needed+'</td><td><span class="status '+(p.needed?'risk':'')+'">'+(p.needed?'طلب شراء':'متوفر')+'</span></td></tr>').join("");
+  el("stock").innerHTML=rows.map(p=>'<tr><td><strong>'+p.name+'</strong></td><td><bdi class="sku">'+p.sku+'</bdi></td><td>'+p.units+'</td><td>'+p.stock+'</td><td>'+(Number.isFinite(p.cover)?arCount(Math.floor(p.cover),"يوم واحد","يومان","أيام","يومًا","يوم"):"تغطية ممتدة")+'</td><td class="'+(p.needed?'qty':'')+'">'+p.needed+'</td><td><span class="status '+(p.needed?'risk':'')+'">'+(p.needed?'طلب شراء':'متوفر')+'</span></td></tr>').join("");
   el("export").disabled=!orders.length;
 }
 document.querySelectorAll("[data-period]").forEach(button=>button.addEventListener("click",()=>{
