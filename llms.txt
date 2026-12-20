@@ -5,6 +5,7 @@
 Software and security tooling engineer building deterministic Python CLIs, .NET 8 desktop hardware telemetry apps (PCMan for Windows WPF-UI and PCMan.Linux for Linux Avalonia UI 11), FastAPI diagnostic dashboards, and DFIR triage toolkits — backed by 1,019 verified automated tests across 13 active maintained repositories, 10 archived legacy suites, and 2 portfolio/profile repos (25 total public repositories).
 
 - Canonical Portfolio Hub: https://abdelrahmanabuzed-onepice.github.io/
+- Open Arabic Engineering Book PDF (البناء الهندسي — C, C++20, .NET 8, C#, SQL/SQLite WAL, Go, Python, 47 pages, 18 SVGs): https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf
 - Live Arabic Mobile Storefronts (/work/): https://abdelrahmanabuzed-onepice.github.io/work/
 - Interactive Raseed Inventory & Reorder Demo (/demos/stockroom/): https://abdelrahmanabuzed-onepice.github.io/demos/stockroom/
 - Direct Services Platform (AR): https://abouzed-services.wormedgpt.workers.dev/
