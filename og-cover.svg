@@ -6,18 +6,22 @@
     </linearGradient>
     <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#34d399"/>
+      <stop offset="55%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#d4af37"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>
-  <rect x="64" y="64" width="1072" height="502" rx="20" fill="#111827" stroke="#1e293b" stroke-width="2"/>
-  <rect x="64" y="64" width="1072" height="8" rx="4" fill="url(#acc)"/>
-  <text x="112" y="168" fill="#38bdf8" font-family="Segoe UI, system-ui, sans-serif" font-size="24" font-weight="700">@abdelrahmanabuzed-onepice &#x2022; OPEN-SOURCE SECURITY &amp; AUTOMATION</text>
-  <text x="112" y="250" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="60" font-weight="800">Abdelrahman Abouzed</text>
-  <text x="112" y="316" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="30" font-weight="500">Systems, Network Diagnostics &amp; Security Automation Engineer</text>
-  <text x="112" y="388" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="24">Python CLIs &#x2022; .NET 8 Telemetry (Windows/Linux) &#x2022; FastAPI HUDs &#x2022; DFIR &amp; TLS Auditing</text>
-  <rect x="112" y="446" width="330" height="56" rx="12" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="277" y="482" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, system-ui, sans-serif" font-size="24" font-weight="700">18 Indexed Repositories</text>
-  <rect x="466" y="446" width="340" height="56" rx="12" fill="rgba(52,211,153,0.14)" stroke="#34d399" stroke-width="1.5"/>
-  <text x="636" y="482" text-anchor="middle" fill="#34d399" font-family="Segoe UI, system-ui, sans-serif" font-size="24" font-weight="700">Deterministic &amp; Verified</text>
+  <rect x="48" y="48" width="1104" height="534" rx="22" fill="#111827" stroke="#243247" stroke-width="2"/>
+  <rect x="48" y="48" width="1104" height="8" rx="4" fill="url(#acc)"/>
+  <text x="104" y="132" fill="#38bdf8" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="700">@ABDELRAHMANABUZED-ONEPICE &#x2022; SECURITY &amp; AUTOMATION</text>
+  <text x="1096" y="132" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="600">abdelrahmanabuzed-onepice.github.io</text>
+  <text x="104" y="232" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="62" font-weight="800">Abdelrahman Abouzed</text>
+  <text x="104" y="294" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="29" font-weight="500">Systems, Network Diagnostics &amp; Security Automation Engineer</text>
+  <text x="104" y="356" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="21">Python CLIs &#x2022; FastAPI Obsidian HUDs &#x2022; .NET 8 Telemetry (Win / Linux) &#x2022; DFIR &amp; TLS Auditing</text>
+  <rect x="104" y="468" width="236" height="52" rx="12" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="222" y="502" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700">13 Active Systems</text>
+  <rect x="356" y="468" width="256" height="52" rx="12" fill="rgba(52,211,153,0.14)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="484" y="502" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700">1,019 Verified Tests</text>
+  <rect x="628" y="468" width="364" height="52" rx="12" fill="rgba(212,175,55,0.14)" stroke="#d4af37" stroke-width="1.5"/>
+  <text x="810" y="502" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700">PCMan v2.31.0 &#x2022; BugHunter v2.1.0</text>
 </svg>

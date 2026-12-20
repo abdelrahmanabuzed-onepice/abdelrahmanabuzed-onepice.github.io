@@ -36,10 +36,14 @@ a{color:inherit}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 
 .top{
-  display:flex;align-items:center;gap:9px;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:9px;
   max-width:720px;margin-inline:auto;padding:18px 20px 0;
   font-size:14px;color:var(--mute);
 }
+.top-id{display:flex;align-items:center;gap:9px}
+.top-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.top-links a{text-decoration:none;color:var(--accent);font-weight:700}
+.top-links a:hover{text-decoration:underline}
 .top .who{color:var(--ink);font-weight:700}
 .top .dot{width:4px;height:4px;border-radius:50%;background:#C9C2B4}
 

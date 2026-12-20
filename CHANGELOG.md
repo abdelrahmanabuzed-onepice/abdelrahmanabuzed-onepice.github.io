@@ -1,0 +1,10 @@
+# Changelog — `abdelrahmanabuzed-onepice.github.io`
+
+## [2026-12-20] — SEO, Visual Proof & Portfolio Alignment Remediation
+
+### Fixed & Added
+- **Social Card & `hreflang` Repair (`P1-3`)**: Generated crisp `og-cover.png` (`1200x630`) via headless Chromium and updated `og:image` / `twitter:image` across `/`, `/work/`, and `/demos/stockroom/`; removed invalid `#arabic-overview` fragment `hreflang`.
+- **Visual Screenshots & Flagship Spotlight (`P3-1`)**: Added 8 verified same-origin screenshots under `assets/screenshots/` (`pcman-dashboard.png`, `netsentinel-hud.png`, `localai-hud.png`, `bughunter-report.png`, `rproxy-hud.png`, `logpulse-report.png`, `qa-tracker.png`, `daily-hub.png`) with descriptive `alt` text and dimensions.
+- **Interactive Demos Integration & Author Unification (`P2-1`, `P2-2`)**: Linked `/work/` and `/demos/stockroom/` from root `index.html`, `llms.txt`, and `sitemap.xml` (`lastmod=2026-12-20`); added canonical URLs, unique metadata, monotonic heading structure (`h1 -> h2 -> h3`), back-navigation, and JSON-LD on `/work/` and `/demos/stockroom/`; unified author identity as `عبدالرحمن أبوزيد` / `Abdelrahman Abouzed`.
+- **Scope, Count & Pricing Consistency (`P1-2`)**: Aligned all 13 active systems (`1,019` verified tests) and 10 archived legacy suites; removed inaccurate `ELF/APK`, `YARA`, `fastapi` (on `local-ai-prompt-toolkit`), `avalonia`/`linux` (on `PCMan`), `wpf-ui`/`windows` (on `PCMan.Linux`), and `PCMan-v3` claims; unified `everyday-dev-tools` to `10` scripts and FastAPI QA service pricing to `$35+`.
+- **Packaging & Automated Verification (`P1-1`, `P2-3`)**: Added 21-line MIT `LICENSE`, `README.md`, `CHANGELOG.md`, `scripts/verify_site.py`, and `.github/workflows/verify-site.yml`.
