@@ -29,8 +29,9 @@ EXPECTED_ACTIVE_REPOS = {
     "rproxy-sentinel": ("rproxy-sentinel", "52 Pytest"),
     "logpulse-forensics": ("logpulse-forensics", "69 Pytest"),
     "qa-playwright-api-starter": ("qa-playwright-api-starter", "36 Pytest"),
-    "bughunter-ai": ("bughunter-ai", "114 Pytest"),
-    "daily-automations": ("daily-automations", "224 Pytest"),
+    "bughunter-ai": ("bughunter-ai", "133 Pytest"),
+    "daily-automations": ("daily-automations", "226 Pytest"),
+    "ai-roundtable-cf": ("ai-roundtable-cf", "80 Vitest + 13 Pytest"),
     "windows-forensics-toolkit": ("windows-forensics-toolkit", "43 Pytest"),
     "network-intel-suite": ("network-intel-suite", "43 Pytest"),
     "reverse-engineering-triage": ("reverse-engineering-triage", "45 Pytest"),
@@ -404,12 +405,12 @@ def check_jsonld_mirroring(parsed: dict[str, PageAuditParser], errors: list[str]
             errors.append(f"index.html FAQ Answer not visible: {a_text!r}")
 
     repolist = by_type["ItemList"][0]
-    if repolist.get("numberOfItems") != 13 or len(repolist.get("itemListElement", [])) != 13:
-        errors.append("index.html JSON-LD ItemList must contain exactly 13 active repositories")
+    if repolist.get("numberOfItems") != 14 or len(repolist.get("itemListElement", [])) != 14:
+        errors.append("index.html JSON-LD ItemList must contain exactly 14 active repositories")
 
     software_nodes = by_type.get("SoftwareSourceCode", [])
-    if len(software_nodes) != 13:
-        errors.append(f"index.html expected 13 SoftwareSourceCode nodes, found {len(software_nodes)}")
+    if len(software_nodes) != 14:
+        errors.append(f"index.html expected 14 SoftwareSourceCode nodes, found {len(software_nodes)}")
 
     seen_names: set[str] = set()
     for node in software_nodes:
@@ -516,7 +517,7 @@ def main() -> int:
 
     print(
         "PASS: abdelrahmanabuzed-onepice.github.io verified "
-        "(3 pages monotonic headings & unique meta, 13 active + 10 archived mirrored in JSON-LD, "
+        "(3 pages monotonic headings & unique meta, 14 active + 10 archived mirrored in JSON-LD, "
         "8 flagship PNGs + 1200x630 og-cover.png, valid sitemap.xml & llms.txt)."
     )
     return 0

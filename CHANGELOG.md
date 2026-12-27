@@ -1,5 +1,10 @@
 # Changelog — `abdelrahmanabuzed-onepice.github.io`
 
+## [2026-12-27] — BugHunter AI v2.2.0, Daily Automations v1.0.2 & AI Roundtable CF Sync
+
+### Updated
+- **14 Active Systems & `1,133` Verified Tests**: Added `ai-roundtable-cf` (`80` Vitest + `13` Pytest) to JSON-LD `SoftwareSourceCode` + `ItemList`, visible cards, `llms.txt`, and `scripts/verify_site.py`; upgraded `bughunter-ai` to `v2.2.0` (`133` Pytest) and `daily-automations` to `v1.0.2` (`226` Pytest).
+
 ## [2026-12-20] — SEO, Visual Proof & Portfolio Alignment Remediation
 
 ### Fixed & Added
