@@ -19,9 +19,9 @@
   <text x="104" y="294" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="29" font-weight="500">Systems, Network Diagnostics &amp; Security Automation Engineer</text>
   <text x="104" y="356" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="21">Python CLIs &#x2022; FastAPI Obsidian HUDs &#x2022; .NET 8 Telemetry (Win / Linux) &#x2022; DFIR &amp; TLS Auditing</text>
   <rect x="104" y="468" width="236" height="52" rx="12" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="222" y="502" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700">13 Active Systems</text>
+  <text x="222" y="502" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700">15 Active Systems</text>
   <rect x="356" y="468" width="256" height="52" rx="12" fill="rgba(52,211,153,0.14)" stroke="#34d399" stroke-width="1.5"/>
-  <text x="484" y="502" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700">1,019 Verified Tests</text>
+  <text x="484" y="502" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700">1,149 Verified Tests</text>
   <rect x="628" y="468" width="364" height="52" rx="12" fill="rgba(212,175,55,0.14)" stroke="#d4af37" stroke-width="1.5"/>
-  <text x="810" y="502" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700">PCMan v2.31.0 &#x2022; BugHunter v2.1.0</text>
+  <text x="810" y="502" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700">PCMan v2.31.0 &#x2022; BugHunter v2.2.0</text>
 </svg>

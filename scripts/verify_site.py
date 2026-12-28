@@ -36,6 +36,7 @@ EXPECTED_ACTIVE_REPOS = {
     "network-intel-suite": ("network-intel-suite", "43 Pytest"),
     "reverse-engineering-triage": ("reverse-engineering-triage", "45 Pytest"),
     "pdf-document-utilities": ("pdf-document-utilities", "42 Pytest"),
+    "anime-tray-companion": ("anime-tray-companion", "16 Pytest"),
 }
 
 EXPECTED_ARCHIVED_REPOS = (
@@ -405,12 +406,12 @@ def check_jsonld_mirroring(parsed: dict[str, PageAuditParser], errors: list[str]
             errors.append(f"index.html FAQ Answer not visible: {a_text!r}")
 
     repolist = by_type["ItemList"][0]
-    if repolist.get("numberOfItems") != 14 or len(repolist.get("itemListElement", [])) != 14:
-        errors.append("index.html JSON-LD ItemList must contain exactly 14 active repositories")
+    if repolist.get("numberOfItems") != 15 or len(repolist.get("itemListElement", [])) != 15:
+        errors.append("index.html JSON-LD ItemList must contain exactly 15 active repositories")
 
     software_nodes = by_type.get("SoftwareSourceCode", [])
-    if len(software_nodes) != 14:
-        errors.append(f"index.html expected 14 SoftwareSourceCode nodes, found {len(software_nodes)}")
+    if len(software_nodes) != 15:
+        errors.append(f"index.html expected 15 SoftwareSourceCode nodes, found {len(software_nodes)}")
 
     seen_names: set[str] = set()
     for node in software_nodes:
@@ -517,7 +518,7 @@ def main() -> int:
 
     print(
         "PASS: abdelrahmanabuzed-onepice.github.io verified "
-        "(3 pages monotonic headings & unique meta, 14 active + 10 archived mirrored in JSON-LD, "
+        "(3 pages monotonic headings & unique meta, 15 active + 10 archived mirrored in JSON-LD, "
         "8 flagship PNGs + 1200x630 og-cover.png, valid sitemap.xml & llms.txt)."
     )
     return 0

@@ -1,5 +1,10 @@
 # Changelog — `abdelrahmanabuzed-onepice.github.io`
 
+## [2026-12-28] — Anime Tray Companion (`Kuro` v1.0.0) Publication & 15-System Sync
+
+### Added & Updated
+- **15 Active Systems & `1,149` Verified Tests**: Added `anime-tray-companion` (`v1.0.0`, `16` Pytest across Python 3.9–3.12) across JSON-LD `SoftwareSourceCode` + `ItemList`, visible repository cards, `llms.txt`, `README.md`, and `scripts/verify_site.py`.
+
 ## [2026-12-27] — BugHunter AI v2.2.0, Daily Automations v1.0.2 & AI Roundtable CF Sync
 
 ### Updated
